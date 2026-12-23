@@ -1,13 +1,26 @@
-# December-2025-Matlab-Projectile-Motion
+# Projectile Motion Simulator (MATLAB) — December 2025
 
-## Overview 
-A basic personal project. 2d projectile motion simulator programmed in Matlab. Based on inputted values, the program will output the theoretical trajectory
-of a point mass in projectile motion.
+A personal project: a 2-D projectile motion simulator that plots the trajectory of a point mass from user inputs.
 
-## How to Use
-The function name is proj_1 and should be inputted in the format of proj_1(initpos, velmag, theta, time)
-initpos stands for intial position and is in x-y format [x-coordinate, y-coordinate]
-velmag stands for magnitude of initial velocity and is inputted as a scalar value
-theta indicates the angle theta and is inputted as a scalar value
-time indicates how long the item is traveling
-Distance is measured in meters, angle is measured in degrees, and time is measured in seconds.
+## How it works
+- Splits the launch velocity into x and y components
+- Steps the motion forward every 0.1 s under gravity (9.81 m/s²) using Euler integration
+- Records the full position history and plots the trajectory with labeled axes
+
+## How to use
+```matlab
+proj_1(initpos, velmag, theta, time)
+```
+| Input | Meaning | Units |
+|---|---|---|
+| `initpos` | starting position `[x, y]` | m |
+| `velmag` | launch speed | m/s |
+| `theta` | launch angle | degrees |
+| `time` | how long to simulate | s |
+
+Example:
+```matlab
+proj_1([0 0], 20, 45, 3)
+```
+
+**Tools:** MATLAB
